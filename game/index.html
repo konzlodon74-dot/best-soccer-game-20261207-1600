@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tiny Cup Final — 5-a-side soccer</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b2e16;color:#eaffea;font-family:Verdana,Arial,sans-serif;text-align:center}
+  h1{font-size:20px;letter-spacing:2px;margin:10px 0 4px}
+  #wrap{display:inline-block;background:#123d1f;padding:10px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+  canvas{display:block;background:#2e8b3a;border-radius:6px}
+  #hud{font-size:13px;margin-top:8px;color:#cfe8cf}
+  kbd{background:#1c4d2a;border:1px solid #3f7d4f;border-radius:4px;padding:1px 5px;font-family:inherit}
+  button{background:#ffd83d;color:#123;border:0;border-radius:6px;padding:8px 18px;font-size:15px;font-weight:bold;cursor:pointer;margin-top:8px}
+</style>
+</head>
+<body>
+<h1>TINY CUP FINAL</h1>
+<div id="wrap">
+  <canvas id="cv" width="900" height="560"></canvas>
+  <div id="hud">Move <kbd>WASD</kbd>/<kbd>Arrows</kbd> · Aim with mouse · <kbd>Click</kbd>/<kbd>Space</kbd> shoot · <kbd>Shift</kbd> sprint · <kbd>P</kbd> pause</div>
+  <button id="startBtn">Kick Off</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
